@@ -1,0 +1,11 @@
+C:\Users\Alice\Documents\Projects\StudentGrid\StudentGrid\obj\Debug\StudentGrid.csproj.AssemblyReference.cache
+C:\Users\Alice\Documents\Projects\StudentGrid\StudentGrid\obj\Debug\StudentGrid.AddForm.resources
+C:\Users\Alice\Documents\Projects\StudentGrid\StudentGrid\obj\Debug\StudentGrid.Form1.resources
+C:\Users\Alice\Documents\Projects\StudentGrid\StudentGrid\obj\Debug\StudentGrid.Properties.Resources.resources
+C:\Users\Alice\Documents\Projects\StudentGrid\StudentGrid\obj\Debug\StudentGrid.csproj.GenerateResource.cache
+C:\Users\Alice\Documents\Projects\StudentGrid\StudentGrid\obj\Debug\StudentGrid.csproj.CoreCompileInputs.cache
+C:\Users\Alice\Documents\Projects\StudentGrid\StudentGrid\bin\Debug\StudentGrid.exe.config
+C:\Users\Alice\Documents\Projects\StudentGrid\StudentGrid\bin\Debug\StudentGrid.exe
+C:\Users\Alice\Documents\Projects\StudentGrid\StudentGrid\bin\Debug\StudentGrid.pdb
+C:\Users\Alice\Documents\Projects\StudentGrid\StudentGrid\obj\Debug\StudentGrid.exe
+C:\Users\Alice\Documents\Projects\StudentGrid\StudentGrid\obj\Debug\StudentGrid.pdb
